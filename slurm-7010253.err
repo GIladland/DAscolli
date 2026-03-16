@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data/engs-pnpl/glandau/MEG2SEM/DAscolli/sentence_decoding/grids/test_pj.py", line 62, in <module>
+    task = Exp(
+           ^^^^
+  File "/data/engs-pnpl/glandau/conda/envs/dascolli/lib/python3.11/site-packages/pydantic/main.py", line 250, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 2 validation errors for Experiment
+data.neuro.Meg.infra
+  Value error, Infra folder parent /path/to/save/cache needs to exist [type=value_error, input_value={'keep_in_ram': True, 'fo...': None, 'max_jobs': 10}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error
+data.feature.HuggingFaceText.infra
+  Value error, Infra folder parent /path/to/save/cache needs to exist [type=value_error, input_value={'keep_in_ram': True, 'fo...oding', 'cluster': None}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.12/v/value_error

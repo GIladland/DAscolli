@@ -1,0 +1,264 @@
+True: the church of st monica said i and half a sovereign if you reach it in twenty minutes
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: putting his hands into his pockets he stretched out his legs in front of the fire and laughed heartily for some minutes
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: not at all
+Pred: minutes minutes minutes
+Corr: minutes minutes minutes
+
+True: now for the eg
+Pred: minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes
+
+True: there will call upon you to night at a quarter to eight o'clock it said a gentleman who desires to consult you upon a matter of the very deepest moment
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: now i know that there are seventeen steps because i have both seen and observed
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: on the contrary my dear sir cried the king nothing could be more successful
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: i keep it only to safeguard myself and to preserve a weapon which will always secure me from any steps which he might take in the future
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: and that was how a great scandal threatened to affect the kingdom of bohemia and how the best plans of mr sherlock holmes were beaten by a woman's wit
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: you have but to name it
+Pred: minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes
+
+True: but to whom to an english lawyer named norton
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: no my brougham is waiting
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: and when will you call
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: our quest is practically finished
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: a married woman grabs at her baby an unmarried one reaches for her jewel box
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: in his eyes she eclipses and predominates the whole of her sex
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: male costume is nothing new to me
+Pred: minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes
+
+True: you took me in completely
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: you did it very nicely doctor he remarked
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: we are but preventing her from injuring another
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: they would have had the lady's purse and watch if it hadn't been for him
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: but he'll be gone before you can get him to hospital he's
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: shouted another
+Pred: minutes minutes
+Corr: minutes minutes
+
+True: now carry out my orders to the letter
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: pshaw
+Pred: minutes
+Corr: minutes
+
+True: it must be where she can lay her hands upon it
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: too large for easy concealment about a woman's dress
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: it is cabinet size
+Pred: minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes
+
+True: there was a group of shabbily dressed men smoking and laughing in a corner a scissors grinder with his wheel two guardsmen who were flirting with a nurse girl and several well dressed young men who were lounging up and down with cigars in their mouths
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: i think perhaps it is almost time that i prepare for the new role i have to play
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: then you may entirely rely on me
+Pred: minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes
+
+True: precisely
+Pred: minutes
+Corr: minutes
+
+True: she showed me as i told you she would
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: nothing could have been better
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: there is only one point on which i must insist
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: and when i raise my hand so you will throw into the room what i give you to throw and will at the same time raise the cry of fire
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: i was sure that i might rely on you
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: just a trifle more i fancy watson
+Pred: minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes
+
+True: it was a delicate point and it widened the field of my inquiry
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: they had driven him home a dozen times from serpentine mews and knew all about him
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: see the advantages of a cabman as a confidant
+Pred: august minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: august minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: i lounged up the side aisle like any other idler who has dropped into a church
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: to sherlock holmes she is always the woman
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: so say the serpentine mews to a man
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: and what of irene adler
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: she is the daintiest thing under a bonnet on this planet
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: i walked round it and examined it closely from every point of view but without noting anything else of interest
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: quite so but the sequel was rather unusual
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: his manner was not effusive
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: i rang the bell and was shown up to the chamber which had formerly been in part my own
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: was the photograph a cabinet
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: holmes took a note of it
+Pred: minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes
+
+True: certainly
+Pred: minutes
+Corr: minutes
+
+True: and irene adler threatens to send them the photograph
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: twice burglars in my pay ransacked her house
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: one night it was on the twentieth of march eighteen hundred eighty eight i was returning from a journey to a patient for i had now returned to civil practice when my way led me through baker street
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: pooh pooh
+Pred: minutes minutes
+Corr: minutes minutes
+
+True: retired from operatic stage ha
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+
+True: then pray consult said holmes shutting his eyes once more
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: why should i attempt to conceal it
+Pred: minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes
+
+True: i was also aware of that murmured holmes settling himself down in his armchair and closing his eyes
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: the august person who employs me wishes his agent to be unknown to you and i may confess at once that the title by which i have just called myself is not exactly my own
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: his dress was rich with a richness which would in england be looked upon as akin to bad taste
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: precisely
+Pred: minutes
+Corr: minutes
+
+True: the paper was made in bohemia i said
+Pred: minutes minutes minutes minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes minutes minutes minutes
+
+True: the adventures of sherlock holmes
+Pred: minutes minutes minutes minutes minutes
+Corr: minutes minutes minutes minutes minutes
+

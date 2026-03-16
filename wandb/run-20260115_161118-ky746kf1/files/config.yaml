@@ -1,0 +1,189 @@
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            r1pef5l71tmrc94ob0yuaf8gnfvofv43:
+                args:
+                    - --brain-experiment
+                    - ./saved/results/sentence_decoding/test/data.dataset=ParkerJones2025|data.train_subsample_ratio=1.0|seed=42
+                    - --dataset
+                    - ParkerJones2025
+                    - --n-timelines
+                    - "1"
+                    - --output-dir
+                    - ./outputs_rosetta
+                cpu_count: 64
+                cpu_count_logical: 64
+                cudaVersion: "12.9"
+                disk:
+                    /:
+                        total: "21407727616"
+                        used: "16570531840"
+                email: dhjayalath@protonmail.com
+                executable: /data/engs-pnpl/lina4368/conda_envs/neuralset/bin/python
+                gpu: NVIDIA L40S
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 18176
+                      memoryTotal: "48305799168"
+                      name: NVIDIA L40S
+                      uuid: GPU-13fa0b10-2903-d09d-e928-3386f7ee505c
+                host: htc-g072
+                memory:
+                    total: "539985408000"
+                os: Linux-5.14.0-427.42.1.el9_4.x86_64-x86_64-with-glibc2.34
+                program: -m sentence_decoding.neurorosetta.train_integrated
+                python: CPython 3.11.14
+                root: /data/engs-pnpl/lina4368/projects/brainai
+                slurm:
+                    cluster_name: htc
+                    conf: /etc/slurm/slurm.conf
+                    cpu_bind: quiet,mask_cpu:0x0000000000015554
+                    cpu_bind_list: "0x0000000000015554"
+                    cpu_bind_type: 'mask_cpu:'
+                    cpu_bind_verbose: quiet
+                    cpus_on_node: "8"
+                    cpus_per_task: "8"
+                    distribution: cyclic
+                    gtids: "0"
+                    job_account: engs-pnpl
+                    job_cpus_per_node: "8"
+                    job_gid: "1001"
+                    job_id: "6998978"
+                    job_name: fakeshell
+                    job_nodelist: htc-g072
+                    job_num_nodes: "1"
+                    job_partition: short
+                    job_qos: priority
+                    job_uid: "7615"
+                    job_user: lina4368
+                    jobid: "6998978"
+                    launch_node_ipaddr: 10.137.128.56
+                    localid: "0"
+                    nnodes: "1"
+                    nodeid: "0"
+                    nodelist: htc-g072
+                    nprocs: "1"
+                    ntasks: "1"
+                    prio_process: "0"
+                    procid: "0"
+                    pty_port: "41601"
+                    pty_win_col: "193"
+                    pty_win_row: "26"
+                    srun_comm_host: 10.137.128.56
+                    srun_comm_port: "40167"
+                    step_gpus: "1"
+                    step_id: "0"
+                    step_launcher_port: "40167"
+                    step_nodelist: htc-g072
+                    step_num_nodes: "1"
+                    step_num_tasks: "1"
+                    step_tasks_per_node: "1"
+                    stepid: "0"
+                    submit_dir: /data/engs-pnpl/lina4368/projects/brainai/saved/results/sentence_decoding/test/data.dataset=ParkerJones2025|data.train_subsample_ratio=1.0|seed=42
+                    submit_host: htc-login03
+                    task_pid: "1751498"
+                    tasks_per_node: "1"
+                    topology_addr: htc-g072
+                    topology_addr_pattern: node
+                    umask: "0022"
+                    working_cluster: htc:10.137.128.38:6817:9216:109
+                startedAt: "2026-01-15T16:11:18.923455Z"
+                writerId: r1pef5l71tmrc94ob0yuaf8gnfvofv43
+        m: []
+        python_version: 3.11.14
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 32
+                - 41
+                - 49
+                - 53
+                - 71
+                - 98
+                - 105
+            "2":
+                - 1
+                - 5
+                - 9
+                - 11
+                - 32
+                - 41
+                - 49
+                - 53
+                - 71
+                - 98
+                - 103
+                - 105
+                - 106
+            "3":
+                - 13
+                - 16
+            "4": 3.11.14
+            "5": 0.23.1
+            "6": 4.57.3
+            "12": 0.23.1
+            "13": linux-x86_64
+apply_lora:
+    value: true
+base_model:
+    value: meta-llama/Llama-3.1-8B-Instruct
+batch_size:
+    value: 4
+brain_checkpoint:
+    value: ""
+brain_experiment:
+    value: ./saved/results/sentence_decoding/test/data.dataset=ParkerJones2025|data.train_subsample_ratio=1.0|seed=42
+cache_path:
+    value: /data/engs-pnpl/lina4368/projects/brainai/saved
+data_path:
+    value: /data/engs-pnpl/datasets
+dataset:
+    value: ParkerJones2025
+gradient_accumulation_steps:
+    value: 4
+lambda_aux:
+    value: 0
+learning_rate:
+    value: 2e-05
+load_in_4bit:
+    value: false
+load_in_8bit:
+    value: false
+logging_steps:
+    value: 10
+lora_alpha:
+    value: 32
+lora_rank:
+    value: 16
+max_grad_norm:
+    value: 1
+max_steps:
+    value: null
+n_timelines:
+    value: 1
+num_epochs:
+    value: 10
+num_workers:
+    value: 4
+output_dir:
+    value: ./outputs_rosetta
+project_name:
+    value: neurorosetta
+prompt_template:
+    value: 'Transcribe the neural recording:'
+save_every_n_epochs:
+    value: 1
+train_subsample_ratio:
+    value: 1
+use_bf16:
+    value: true
+use_wandb:
+    value: true
+warmup_steps:
+    value: 100
+weight_decay:
+    value: 0.01
